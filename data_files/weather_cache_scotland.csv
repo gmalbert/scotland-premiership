@@ -92,13 +92,13 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 4.6020002365112305,89.0,1.2999999523162842,0.0,Light drizzle,Light drizzle,Kilmarnock_2026-12-02,Kilmarnock
 6.232499599456787,89.0,1.0,0.0,Moderate drizzle,Moderate drizzle,Rangers_2026-12-02,Rangers
 3.875999927520752,91.0,2.5999999046325684,0.0,Overcast,Overcast,St Johnstone_2026-12-02,St Johnstone
-7.277500152587891,87.0,5.099999904632568,0.0,Slight rain,Slight rain,Aberdeen_2026-12-05,Aberdeen
-5.093999862670898,87.0,2.0,0.0,Moderate drizzle,Moderate drizzle,Celtic_2026-12-05,Celtic
-6.787499904632568,82.0,2.9000000953674316,0.0,Light drizzle,Light drizzle,Dundee_2026-12-05,Dundee
-5.513000011444092,89.0,2.299999952316284,0.0,Light drizzle,Light drizzle,Motherwell_2026-12-05,Motherwell
-6.71999979019165,85.0,2.299999952316284,0.0,Moderate drizzle,Moderate drizzle,St Mirren_2026-12-05,St Mirren
-0.4659999907016754,97.0,0.8999999761581421,0.0,Light drizzle,Light drizzle,Hibernian_2026-12-07,Hibernian
-10.149999618530273,96.7077407836914,3.9427146911621094,0.0,Overcast,Overcast,Dundee United_2026-12-12,Dundee United
-11.399999618530273,94.19896697998047,4.4721360206604,0.0,Overcast,Overcast,Falkirk_2026-12-12,Falkirk
-11.149999618530273,96.41175079345703,3.700000047683716,0.10000000149011612,Light drizzle,Light drizzle,Kilmarnock_2026-12-12,Kilmarnock
-9.399999618530273,81.53958892822266,7.382411479949951,0.0,Overcast,Overcast,Heart of Midlothian_2026-12-13,Heart of Midlothian
+7.527500152587891,87.0,5.699999809265137,0.0,Slight rain,Slight rain,Aberdeen_2026-12-05,Aberdeen
+5.894000053405762,88.0,2.200000047683716,0.0,Moderate drizzle,Moderate drizzle,Celtic_2026-12-05,Celtic
+6.6875,85.0,2.4000000953674316,0.0,Moderate drizzle,Moderate drizzle,Dundee_2026-12-05,Dundee
+5.513000011444092,90.0,2.200000047683716,0.0,Moderate drizzle,Moderate drizzle,Motherwell_2026-12-05,Motherwell
+7.119999885559082,86.0,2.5,0.0,Moderate drizzle,Moderate drizzle,St Mirren_2026-12-05,St Mirren
+6.865999698638916,86.0,2.5,0.10000000149011612,Light drizzle,Light drizzle,Hibernian_2026-12-07,Hibernian
+6.75,87.3780746459961,5.968249320983887,0.0,Fog,Fog,Dundee United_2026-12-12,Dundee United
+8.0,81.92070007324219,6.07309627532959,0.0,Light drizzle,Light drizzle,Falkirk_2026-12-12,Falkirk
+9.050000190734863,82.62519836425781,7.22097635269165,0.10000000149011612,Light drizzle,Light drizzle,Kilmarnock_2026-12-12,Kilmarnock
+8.0,91.81555938720703,2.912473201751709,0.0,Light drizzle,Light drizzle,Heart of Midlothian_2026-12-13,Heart of Midlothian
