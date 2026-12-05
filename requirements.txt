@@ -1,7 +1,7 @@
 # Keep the public index authoritative for ordinary packages. The deployment
 # runtime only needs the consumer-facing prediction app.
 --index-url https://pypi.org/simple
-pitch-oracle-core[consumer] @ git+https://github.com/gmalbert/pitch-oracle-core.git@799e4fb9761426a677db6ad61841a824a990eba3
+pitch-oracle-core[consumer] @ git+https://github.com/gmalbert/pitch-oracle-core.git@7b58b67b1475f4cfe4fd0d817d0cf286bb5c6476
 streamlit==1.60.0
 numpy==2.4.6
 pandas==3.0.5
