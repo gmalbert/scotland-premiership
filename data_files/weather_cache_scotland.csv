@@ -97,14 +97,14 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 6.6875,85.0,2.4000000953674316,0.0,Moderate drizzle,Moderate drizzle,Dundee_2026-12-05,Dundee
 5.513000011444092,90.0,2.200000047683716,0.0,Moderate drizzle,Moderate drizzle,Motherwell_2026-12-05,Motherwell
 7.119999885559082,86.0,2.5,0.0,Moderate drizzle,Moderate drizzle,St Mirren_2026-12-05,St Mirren
-10.15250015258789,84.0,3.799999952316284,0.0,Light drizzle,Light drizzle,Hibernian_2026-12-07,Hibernian
-7.150500297546387,95.0,4.199999809265137,0.699999988079071,Slight rain,Slight rain,Dundee United_2026-12-12,Dundee United
-8.437000274658203,89.0,3.799999952316284,0.5,Moderate drizzle,Moderate drizzle,Falkirk_2026-12-12,Falkirk
-9.315000534057617,94.0,5.699999809265137,1.5,Slight rain,Slight rain,Kilmarnock_2026-12-12,Kilmarnock
-3.25,96.18212890625,0.8999999761581421,0.0,Moderate drizzle,Moderate drizzle,Heart of Midlothian_2026-12-13,Heart of Midlothian
-4.25,80.83794403076172,4.07001256942749,0.0,Slight rain showers,Slight rain showers,Dundee United_2026-12-19,Dundee United
-5.859499931335449,84.57233428955078,4.763401985168457,0.10000000149011612,Slight rain,Slight rain,Hibernian_2026-12-19,Hibernian
-5.599999904632568,87.26839447021484,4.295346260070801,0.30000001192092896,Moderate rain showers,Moderate rain showers,Motherwell_2026-12-19,Motherwell
-5.849999904632568,88.2164535522461,4.136725902557373,0.20000000298023224,Moderate rain showers,Moderate rain showers,St Mirren_2026-12-19,St Mirren
-3.3499999046325684,84.28125762939453,7.996405601501465,0.30000001192092896,Dense drizzle,Dense drizzle,Aberdeen_2026-12-20,Aberdeen
-3.9000000953674316,85.25634002685547,4.427188396453857,0.0,Slight rain showers,Slight rain showers,Rangers_2026-12-20,Rangers
+10.852499961853027,83.0,2.9000000953674316,0.0,Light drizzle,Light drizzle,Hibernian_2026-12-07,Hibernian
+7.05049991607666,97.0,4.400000095367432,0.6000000238418579,Moderate drizzle,Moderate drizzle,Dundee United_2026-12-12,Dundee United
+7.63700008392334,94.0,2.299999952316284,1.0,Dense drizzle,Dense drizzle,Falkirk_2026-12-12,Falkirk
+8.515000343322754,90.0,4.699999809265137,0.5,Slight rain,Slight rain,Kilmarnock_2026-12-12,Kilmarnock
+6.444499969482422,84.0,4.099999904632568,0.0,Light drizzle,Light drizzle,Heart of Midlothian_2026-12-13,Heart of Midlothian
+2.25,86.3139419555664,5.580322742462158,0.0,Light drizzle,Light drizzle,Dundee United_2026-12-19,Dundee United
+3.6595001220703125,83.11491394042969,7.000714302062988,0.10000000149011612,Moderate drizzle,Moderate drizzle,Hibernian_2026-12-19,Hibernian
+2.549999952316284,91.13590240478516,5.720139980316162,0.20000000298023224,Slight snow showers,Slight snow showers,Motherwell_2026-12-19,Motherwell
+2.5999999046325684,91.13935852050781,4.424081802368164,0.30000001192092896,Slight snow showers,Slight snow showers,St Mirren_2026-12-19,St Mirren
+7.300000190734863,81.25799560546875,11.590620994567871,0.20000000298023224,Slight rain showers,Slight rain showers,Aberdeen_2026-12-20,Aberdeen
+8.600000381469727,76.75997924804688,10.25,0.5,Slight snow showers,Slight snow showers,Rangers_2026-12-20,Rangers
