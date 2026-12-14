@@ -2,7 +2,7 @@
 
 from dataclasses import replace
 
-from pitch_oracle_core import get_league_config
+from pitch_oracle_core import ThemeConfig, get_league_config
 
 
 # Open-Meteo needs one coordinate per home ground.  Keep these in the consumer
@@ -29,4 +29,12 @@ STADIUM_COORDINATES = {
 LEAGUE_CONFIG = replace(
     get_league_config("scotland"),
     stadium_coordinates=STADIUM_COORDINATES,
+    theme=ThemeConfig(
+        primary="#2c4f9e",
+        primary_dark="#1a2f5f",
+        sidebar="#eef1f6",
+        page="#ffffff",
+        border="#d8dfe9",
+        muted="#64748b",
+    ),
 )

@@ -1,0 +1,7 @@
+# Cloudflare Pages build configuration for the Git-connected Pitch Oracle
+# Scottish Premiership project. Pages reads this file for the settings it
+# supports; the build command and root directory are dashboard settings.
+
+name = "pitch-oracle-scotland"
+compatibility_date = "2026-12-13"
+pages_build_output_dir = "web/dist"

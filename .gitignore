@@ -10,3 +10,5 @@ venv/
 .cache.sqlite
 .playwright-cli/
 *code-workspace
+web/node_modules/
+dist/
