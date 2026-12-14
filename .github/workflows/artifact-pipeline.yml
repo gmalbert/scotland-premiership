@@ -14,9 +14,9 @@ concurrency:
 
 jobs:
   build-and-validate:
-    uses: gmalbert/pitch-oracle-core/.github/workflows/precompute-consumer.yml@456dd0f84a47b438253b36fd8fd3d92d1bcf82d5
+    uses: gmalbert/pitch-oracle-core/.github/workflows/precompute-consumer.yml@1d8d80487358d02a1ce398a97a4ac74488b1bc29
     with:
-      core_ref: 799e4fb9761426a677db6ad61841a824a990eba3
+      core_ref: 1d8d80487358d02a1ce398a97a4ac74488b1bc29
       league_key: scotland
       odds_api_io_bookmakers: ${{ vars.ODDS_API_IO_BOOKMAKERS || 'DraftKings,Bet365' }}
       data_command: >-
