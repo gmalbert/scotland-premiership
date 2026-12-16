@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:51:29.701783+00:00",
-  "source_revision": "6b2a42fdbd71414744afcab293a17c9802335d56",
+  "generated_at": "2026-12-16T03:02:20.123921+00:00",
+  "source_revision": "46ac24dc0f3c4857924575be8f37c0b2de9a9a72",
   "league": {
     "key": "scotland",
     "display_name": "Scottish Premiership",
@@ -20,12 +20,12 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 5812,
-      "sha256": "f122fcd1608f60ef76992a9e8265a0d5c206b42c2dfd02f9a769172f1bc02bb7"
+      "sha256": "3023800b209ffd1279b750803cf96bd9c0cde764c46eaddbf392bed9a0e13748"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 57851,
-      "sha256": "0d6da403c9f660a7318f18ab1bb6b866a17cc09848b7c899d64a2923407fa18b"
+      "bytes": 57816,
+      "sha256": "8ec1cc17fa7a5d1685b4b566744dfa370c757ee718af1abf1e04fdd8b88bc66d"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -39,13 +39,13 @@
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2438,
-      "sha256": "ed06335fbd06c5e48893866df34f2bc81d73b9fdb0aabf04dbc2a3d37266df68"
+      "bytes": 2437,
+      "sha256": "52eb3a89d4158bd9e6202ecb61e7120b82792aa72edb00dcd88ef52e895e25ee"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 687,
-      "sha256": "a35ea6db0cb56173f938ef0fed6b502148afe66e22593e00a27ec4c5bd2f1c6c"
+      "sha256": "7b8114f0751af4b27cf655214105464fd806de414fa7df7d8e7eec02fe4b1432"
     },
     "teams": {
       "url": "/data/teams.json",
