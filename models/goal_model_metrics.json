@@ -1,9 +1,9 @@
 {
-  "fixtures": 204,
-  "brier": 0.5586681355633203,
-  "log_loss": 1.3663234180553934,
-  "rps": 0.20072671365449224,
-  "test_fixtures": 204,
-  "train_fixtures": 813,
+  "fixtures": 205,
+  "brier": 0.5603115244205291,
+  "log_loss": 1.3695233530507922,
+  "rps": 0.20037241955034849,
+  "test_fixtures": 205,
+  "train_fixtures": 818,
   "xi": 0.0018
 }

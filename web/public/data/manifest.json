@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:00:32.328255+00:00",
-  "source_revision": "6b907d8b4e416c4ccbcd545a2698f7c7a31909f6",
+  "generated_at": "2026-12-22T15:09:12.812050+00:00",
+  "source_revision": "c853904983b16956c9f94a362251e5329189c3bd",
   "league": {
     "key": "scotland",
     "display_name": "Scottish Premiership",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 5210,
-      "sha256": "c8054e6b299975715cad6809941e7915348163ac9d63fab21d1e1e4e60d0bdc3"
+      "bytes": 5812,
+      "sha256": "a0ff3d570198316f1075562703118b786b19156ee30999059d2030d59669c93f"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 52125,
-      "sha256": "28b29e161f7a00e91db31ada2a0c6b55d6b2303147465e65e891b0c84f169aeb"
+      "bytes": 58075,
+      "sha256": "471147232f7bedcc984ccabf9c313113c8a21dbd4e8c618a45b878722bf37388"
     },
     "standings": {
       "url": "/data/standings.json",
       "bytes": 1617,
-      "sha256": "b4d7511e579642f4ddb33bd32fa359ff7129a7d7805fff40eade8edf50c34300"
+      "sha256": "f561bb21d6c0de47e728ced3bb2492c081bc602d60482a535c3fa6ef7bab36a0"
     },
     "statistics": {
       "url": "/data/statistics.json",
       "bytes": 777,
-      "sha256": "75abc69b4990d26b7806c4102e94780f3c9a70a34dcccbc0792f9c2b9de4b510"
+      "sha256": "60ec05aa848638f2268044fd0597913bb773c6440a274910a9bd7b15b1701c1c"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2431,
-      "sha256": "b2e90b8ba91434552211abdb131c714dd6b8022e8aca53a7b1b341c8c826b022"
+      "bytes": 2433,
+      "sha256": "64a700771c5e75f73527f2eeaac28fdbdaa2f76c16db541e3f7f7a4e80e84903"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 687,
-      "sha256": "56587e270ba51acf4dbb31164f4d57b37d0970b71d0e6edec32b837428bc6a6a"
+      "sha256": "94899fe8df97d617ad5b310f3f777ac003bcede7ad4126e7c598eb87cc5cccd0"
     },
     "teams": {
       "url": "/data/teams.json",
