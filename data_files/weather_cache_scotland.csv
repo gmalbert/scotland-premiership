@@ -114,21 +114,21 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 4.72599983215332,81.0,5.5,0.0,Slight rain,Slight rain,St Johnstone_2026-12-26,St Johnstone
 4.9019999504089355,87.0,4.0,0.5,Moderate rain,Moderate rain,Kilmarnock_2026-12-26,Kilmarnock
 10.184500694274902,88.0,8.300000190734863,0.20000000298023224,Light drizzle,Light drizzle,Heart of Midlothian_2026-12-27,Heart of Midlothian
-3.0774998664855957,77.0,4.900000095367432,0.10000000149011612,Light drizzle,Light drizzle,Aberdeen_2026-12-30,Aberdeen
-3.8005001544952393,70.0,5.199999809265137,0.10000000149011612,Light drizzle,Light drizzle,Dundee United_2026-12-30,Dundee United
-5.015999794006348,58.0,5.300000190734863,0.0,Light drizzle,Light drizzle,Hibernian_2026-12-30,Hibernian
-3.9149999618530273,79.0,7.599999904632568,1.0,Slight rain,Slight rain,Kilmarnock_2026-12-30,Kilmarnock
-3.9135000705718994,80.0,6.099999904632568,0.800000011920929,Moderate drizzle,Moderate drizzle,Rangers_2026-12-30,Rangers
-3.4579999446868896,78.0,5.199999809265137,0.0,Light drizzle,Light drizzle,St Johnstone_2026-12-30,St Johnstone
-0.6875,69.0,4.800000190734863,0.0,Overcast,Overcast,Dundee_2027-01-02,Dundee
-1.687000036239624,69.0,3.0,0.0,Overcast,Overcast,Falkirk_2027-01-02,Falkirk
-0.994499921798706,68.0,2.9000000953674316,0.0,Overcast,Overcast,Heart of Midlothian_2027-01-02,Heart of Midlothian
-0.36299997568130493,80.0,2.700000047683716,0.0,Overcast,Overcast,Motherwell_2027-01-02,Motherwell
--2.5295000076293945,91.11488342285156,0.11180340498685837,0.0,Fog,Fog,Rangers_2027-01-03,Rangers
--2.743000030517578,96.35130310058594,0.39051249623298645,0.0,Fog,Fog,St Mirren_2027-01-03,St Mirren
-1.3709999322891235,84.66276550292969,6.400195598602295,0.10000000149011612,Slight snow showers,Slight snow showers,Aberdeen_2027-01-09,Aberdeen
-1.4424999952316284,89.09913635253906,2.9504237174987793,0.0,Slight snow showers,Slight snow showers,Celtic_2027-01-09,Celtic
-2.259500026702881,79.67910766601562,4.804164886474609,0.0,Slight snow showers,Slight snow showers,Hibernian_2027-01-09,Hibernian
-1.9609999656677246,87.54428100585938,3.2729954719543457,0.10000000149011612,Slight snow showers,Slight snow showers,Kilmarnock_2027-01-09,Kilmarnock
-2.2774999141693115,75.14453125,2.915475845336914,0.0,Slight snow showers,Slight snow showers,St Johnstone_2027-01-09,St Johnstone
-1.7144999504089355,77.0075912475586,4.232316017150879,0.0,Slight snow showers,Slight snow showers,Dundee United_2027-01-09,Dundee United
+2.829625129699707,73.5,5.099999904632568,0.0,Light drizzle,Light drizzle,Aberdeen_2026-12-30,Aberdeen
+2.1052498817443848,86.0,5.174999713897705,0.30000001192092896,Slight snow fall,Slight snow fall,Dundee United_2026-12-30,Dundee United
+2.555874824523926,86.25,4.800000190734863,1.3999998569488525,Slight snow fall,Slight snow fall,Hibernian_2026-12-30,Hibernian
+2.8677501678466797,91.75,6.200000286102295,0.45000001788139343,Moderate drizzle,Moderate drizzle,Kilmarnock_2026-12-30,Kilmarnock
+2.915249824523926,85.5,5.824999809265137,0.20000000298023224,Moderate rain,Moderate rain,Rangers_2026-12-30,Rangers
+2.196500062942505,84.75,5.625,0.0,Moderate drizzle,Moderate drizzle,St Johnstone_2026-12-30,St Johnstone
+2.7375001907348633,76.0,3.0,0.0,Light drizzle,Light drizzle,Dundee_2027-01-02,Dundee
+2.0869998931884766,74.0,2.5,0.0,Moderate drizzle,Moderate drizzle,Falkirk_2027-01-02,Falkirk
+2.944499969482422,72.0,2.4000000953674316,0.0,Light drizzle,Light drizzle,Heart of Midlothian_2027-01-02,Heart of Midlothian
+-1.8869999647140503,87.0,1.600000023841858,0.0,Dense drizzle,Dense drizzle,Motherwell_2027-01-02,Motherwell
+-2.2365000247955322,94.0,1.2999999523162842,0.0,Overcast,Overcast,Rangers_2027-01-03,Rangers
+-2.2300000190734863,94.0,1.2999999523162842,0.0,Overcast,Overcast,St Mirren_2027-01-03,St Mirren
+0.7210000157356262,86.46989440917969,3.159905195236206,0.0,Light drizzle,Light drizzle,Aberdeen_2027-01-09,Aberdeen
+1.8424999713897705,88.810791015625,1.665082573890686,0.0,Slight snow showers,Slight snow showers,Celtic_2027-01-09,Celtic
+3.059500217437744,85.47014617919922,4.146384239196777,0.0,Light drizzle,Light drizzle,Hibernian_2027-01-09,Hibernian
+5.310999870300293,83.61595153808594,2.8991377353668213,0.0,Light drizzle,Light drizzle,Kilmarnock_2027-01-09,Kilmarnock
+-1.1225000619888306,94.99137878417969,1.6140012741088867,0.0,Slight snow showers,Slight snow showers,St Johnstone_2027-01-09,St Johnstone
+0.1145000085234642,93.32351684570312,3.2163643836975098,0.0,Slight snow showers,Slight snow showers,Dundee United_2027-01-09,Dundee United
