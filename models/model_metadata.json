@@ -51,5 +51,5 @@
   "calibration_method": "temperature_scaling",
   "production_model": "regularized_multinomial_logistic_regression",
   "release_gate": "beats_training_class_prior_on_log_loss_and_brier",
-  "generated_at": "2026-12-29T15:54:15.281618+00:00"
+  "generated_at": "2026-12-30T15:21:04.236618+00:00"
 }
